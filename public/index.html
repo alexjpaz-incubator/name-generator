@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Name generator</title>
+<meta name="description" content="Random names the way Docker names containers.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+<section id="stage" aria-label="Your name">
+  <h1>Name generator</h1>
+  <div id="load">
+    <div class="rig" aria-hidden="true"></div>
+    <div class="box" id="box"><output id="name"></output></div>
+  </div>
+  <div id="quay">
+    <p id="fact"></p>
+    <div class="acts">
+      <button id="next" type="button" class="big">New name</button>
+      <button id="copy" type="button">Copy</button>
+      <button id="save" type="button">Save</button>
+      <button id="back" type="button">Back</button>
+    </div>
+    <fieldset id="opts"><legend class="vh">Format</legend>
+      <label for="sep">Between words <select id="sep"><option value="_">underscore _</option><option value="-">hyphen -</option><option value=" ">space</option><option value="">nothing</option></select></label>
+      <label for="digits"><input type="checkbox" id="digits">Add a number</label>
+      <label for="match"><input type="checkbox" id="match">Same first letter</label>
+    </fieldset>
+  </div>
+</section>
+<section id="yard" aria-labelledby="yardh">
+  <div class="head"><h2 id="yardh">A dozen more</h2>
+    <div class="acts"><button id="more" type="button">New dozen</button><button id="all" type="button">Copy all</button></div></div>
+  <p>Choose one to copy it.</p>
+  <ul id="stack"></ul>
+</section>
+<section id="kept" aria-labelledby="kepth" hidden>
+  <h2 id="kepth">Saved</h2><p>Kept in this browser only.</p>
+  <ul id="saved"></ul>
+</section>
+</main>
+<p id="toast" role="status"></p>
+<script type="module" src="app.js"></script>
+</body></html>
